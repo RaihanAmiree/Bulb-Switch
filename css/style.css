@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+#bulb {
+  width: 250px;
+  margin-bottom: 0px;
+  height: auto;
+}
+.bulb{
+    margin: auto;
+    width: 250px;
+    height: 500px;
+}
+.switch{
+    margin-left: 1000px;
+    width: 75px;
+    height: 200px;
+    margin-top: -100px;
+    position: absolute;
+}
+#switch {
+  width: 75px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+body {
+    position: relative;
+    background-image: url(/Images/room-wall\ dark.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+
+}
+
+@media (max-width: 1024px) {
+  .switch{
+    margin-left: 700px;
+  }
+}
+@media (max-width: 486px) {
+  .switch{
+    margin-left: 300px;
+  }
+}
